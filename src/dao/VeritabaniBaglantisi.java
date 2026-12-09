@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class VeritabaniBaglantisi {
     private static final String URL = "jdbc:mysql://localhost:3306/butce_takip";
     private static final String KULLANICI = "root";
-    private static final String SIFRE = "Berfin12."; 
+    private static final String SIFRE = "sql sifresi"; 
 
     public static Connection baglan() {
         try {
